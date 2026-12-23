@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="760" viewBox="0 0 520 760" role="img" aria-labelledby="audience-targeting-flow-title audience-targeting-flow-desc">
+  <title id="audience-targeting-flow-title">From insight to growth</title>
+  <desc id="audience-targeting-flow-desc">A high-level business view of customer insight becoming an audience product, a commercial offer, and measurable outcomes.</desc>
+  <defs>
+    <style>.bg{fill:#f5f8fd}.card{fill:#fff;stroke:#bdc8d6;stroke-width:2}.ink{fill:#132238}.muted{fill:#536277}.blue{fill:#1457d9}.eyebrow{font:800 12px Arial,sans-serif;letter-spacing:1.3px}.title{font:700 30px Arial,sans-serif}.step{font:800 12px Arial,sans-serif;letter-spacing:1px}.card-title{font:700 20px Arial,sans-serif}.copy{font:400 14px Arial,sans-serif}.metric{font:700 17px Arial,sans-serif}.line{stroke:#bdc8d6;stroke-width:2}</style>
+  </defs>
+  <rect class="bg" width="520" height="760" rx="18"/>
+  <text x="40" y="48" class="eyebrow blue">HIGH-LEVEL BUSINESS VIEW</text>
+  <text x="40" y="88" class="title ink">From insight to growth</text>
+
+  <line x1="260" y1="208" x2="260" y2="224" class="line"/>
+  <line x1="260" y1="352" x2="260" y2="368" class="line"/>
+  <line x1="260" y1="496" x2="260" y2="512" class="line"/>
+
+  <g><rect x="40" y="112" width="440" height="96" rx="8" class="card"/><text x="64" y="138" class="step blue">01 · INSIGHT</text><text x="64" y="166" class="card-title ink">Customer signals</text><text x="64" y="192" class="copy muted">Behavioral targeting + member analytics</text></g>
+  <g><rect x="40" y="224" width="440" height="128" rx="8" class="card"/><text x="64" y="252" class="step blue">02 · PRODUCT</text><text x="64" y="286" class="card-title ink">Audience offer</text><text x="64" y="318" class="copy muted">Adaptable to different client briefs</text></g>
+  <g><rect x="40" y="368" width="440" height="128" rx="8" class="card"/><text x="64" y="396" class="step blue">03 · COMMERCIALIZED</text><text x="64" y="430" class="card-title ink">Premium add-on</text><text x="64" y="462" class="copy muted">Positioned with Sales alongside core media</text></g>
+  <g><rect x="40" y="512" width="440" height="152" rx="8" class="card"/><text x="64" y="540" class="step blue">04 · OUTCOME</text><text x="64" y="574" class="card-title ink">Measured growth</text><text x="64" y="618" class="metric ink">10% CTR lift</text><text x="256" y="608" class="metric ink">20% upsell</text><text x="256" y="632" class="metric ink">revenue growth</text></g>
+</svg>

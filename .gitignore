@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Source/reference materials are not part of the public portfolio site.
+reference/

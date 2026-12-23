@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="760" viewBox="0 0 520 760" role="img" aria-labelledby="rag-architecture-title rag-architecture-desc">
+  <title id="rag-architecture-title">Grounded marketing insight</title>
+  <desc id="rag-architecture-desc">A simplified vertical flow from customer context through retrieval and grounded generation to marketing exploration.</desc>
+  <defs>
+    <style>.bg{fill:#f7f9fc}.card{fill:#fff;stroke:#bdc8d6;stroke-width:2}.ink{fill:#132238}.muted{fill:#536277}.blue{fill:#1457d9}.eyebrow{font:800 13px Arial,sans-serif;letter-spacing:1.3px}.title{font:700 32px Arial,sans-serif}.step{font:800 13px Arial,sans-serif;letter-spacing:1px}.card-title{font:700 22px Arial,sans-serif}.copy{font:400 16px Arial,sans-serif}.line{stroke:#9eacbd;stroke-width:2}</style>
+  </defs>
+  <rect class="bg" width="520" height="760" rx="18"/>
+  <text x="40" y="48" class="eyebrow blue">SIMPLIFIED RAG VALUE FLOW</text>
+  <text x="40" y="88" class="title ink">Grounded marketing insight</text>
+
+  <line x1="260" y1="208" x2="260" y2="224" class="line"/>
+  <line x1="260" y1="352" x2="260" y2="368" class="line"/>
+  <line x1="260" y1="496" x2="260" y2="512" class="line"/>
+
+  <g><rect x="40" y="112" width="440" height="96" rx="8" class="card"/><text x="64" y="140" class="step blue">01 · CONTEXT</text><text x="64" y="174" class="card-title ink">Customer + behavioral signals</text></g>
+  <g><rect x="40" y="224" width="440" height="128" rx="8" class="card"/><text x="64" y="252" class="step blue">02 · RETRIEVE</text><text x="64" y="286" class="card-title ink">Relevant records</text><text x="64" y="318" class="copy muted">Semantic matching surfaces useful context</text></g>
+  <g><rect x="40" y="368" width="440" height="128" rx="8" class="card"/><text x="64" y="396" class="step blue">03 · GROUND</text><text x="64" y="430" class="card-title ink">Evidence-aware generation</text><text x="64" y="462" class="copy muted">Retrieved context informs the response</text></g>
+  <g><rect x="40" y="512" width="440" height="152" rx="8" class="card"/><text x="64" y="540" class="step blue">04 · EXPLORE</text><text x="64" y="574" class="card-title ink">Marketing direction</text><text x="64" y="606" class="copy muted">Audience insight + campaign ideas</text><text x="64" y="632" class="copy muted">reviewed in a Streamlit prototype</text></g>
+</svg>
